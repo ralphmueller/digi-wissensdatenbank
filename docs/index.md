@@ -19,13 +19,13 @@ Finde leicht verständliche **Begriffe**, **Anleitungen** und **Artikel** – je
 
 ### Stammtisch für Digitales
 
-**Dienstag, 24. November 2026 um 18:30 Uhr** — Gute Stube, Marktplatz 2, Gersfeld
+**Dienstag, 22. Dezember 2026 um 18:30 Uhr** — Gute Stube, Marktplatz 2, Gersfeld
 
-Thema: **Offene Fragestunde**
+Thema: **Fragen und Antworten**
 
 ### Einzelberatung
 
-**Nächster Termin: Mittwoch, 2. Dezember 2026, 14:00–16:00 Uhr** — Gute Stube, Marktplatz 2, Gersfeld
+**Nächster Termin: Mittwoch, 16. Dezember 2026, 14:00–16:00 Uhr** — Gute Stube, Marktplatz 2, Gersfeld
 
 [Mehr Informationen](03-artikel/stammtisch-und-einzelberatung.md){ .md-button .md-button--primary }
 
