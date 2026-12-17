@@ -25,7 +25,7 @@ Thema: **Fragen und Antworten**
 
 ### Einzelberatung
 
-**Nächster Termin: Mittwoch, 16. Dezember 2026, 14:00–16:00 Uhr** — Gute Stube, Marktplatz 2, Gersfeld
+**Nächster Termin: Mittwoch, 13. Januar 2027, 14:00–16:00 Uhr** — Gute Stube, Marktplatz 2, Gersfeld
 
 [Mehr Informationen](03-artikel/stammtisch-und-einzelberatung.md){ .md-button .md-button--primary }
 
