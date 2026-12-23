@@ -19,9 +19,9 @@ Finde leicht verständliche **Begriffe**, **Anleitungen** und **Artikel** – je
 
 ### Stammtisch für Digitales
 
-**Dienstag, 22. Dezember 2026 um 18:30 Uhr** — Gute Stube, Marktplatz 2, Gersfeld
+**Dienstag, 19. Januar 2027 um 18:30 Uhr** — Gute Stube, Marktplatz 2, Gersfeld
 
-Thema: **Fragen und Antworten**
+Thema: **Handy sichern – Android, Samsung, iPhone**
 
 ### Einzelberatung
 
